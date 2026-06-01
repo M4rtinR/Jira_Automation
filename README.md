@@ -27,7 +27,7 @@ Extracts tickets from a Jira board that are either **In Progress** or **closed w
 ## Configuration
 
 | Variable | Required | Description | Example for Tech-Int Board |
-|---|---|---|
+|---|---|---|---|
 | `JIRA_BASE_URL` | Yes | Your Jira Cloud URL, e.g. `https://your-org.atlassian.net` | https://input-output.atlassian.net/ |
 | `JIRA_EMAIL` | Yes | The email address associated with your Atlassian account | martin.ross@iohk.io |
 | `JIRA_API_TOKEN` | Yes | API token generated from [Atlassian account settings](https://id.atlassian.net/manage-profile/security/api-tokens) | - |
