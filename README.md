@@ -26,14 +26,14 @@ Extracts tickets from a Jira board that are either **In Progress** or **closed w
 
 ## Configuration
 
-| Variable | Required | Description |
+| Variable | Required | Description | Example for Tech-Int Board |
 |---|---|---|
-| `JIRA_BASE_URL` | Yes | Your Jira Cloud URL, e.g. `https://your-org.atlassian.net` |
-| `JIRA_EMAIL` | Yes | The email address associated with your Atlassian account |
-| `JIRA_API_TOKEN` | Yes | API token generated from [Atlassian account settings](https://id.atlassian.net/manage-profile/security/api-tokens) |
-| `JIRA_BOARD_ID` | Yes | Numeric board ID — visible in the URL when viewing the board |
-| `JIRA_ASSIGNEE_FILTER` | No | Set to `currentUser()` to return only your tickets, or leave blank for all assignees |
-| `OUTPUT_FILE` | No | Output filename (default: `tickets.json`) |
+| `JIRA_BASE_URL` | Yes | Your Jira Cloud URL, e.g. `https://your-org.atlassian.net` | https://input-output.atlassian.net/ |
+| `JIRA_EMAIL` | Yes | The email address associated with your Atlassian account | martin.ross@iohk.io |
+| `JIRA_API_TOKEN` | Yes | API token generated from [Atlassian account settings](https://id.atlassian.net/manage-profile/security/api-tokens) | - |
+| `JIRA_BOARD_ID` | Yes | Numeric board ID — visible in the URL when viewing the board | 7855 |
+| `JIRA_ASSIGNEE_FILTER` | No | Set to `currentUser()` to return only your tickets, or leave blank for all assignees | - |
+| `OUTPUT_FILE` | No | Output filename (default: `tickets.json`) | - |
 
 ## Output
 
